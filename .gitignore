@@ -1,0 +1,26 @@
+# MicroPython / K230
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+._*
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# System files
+*.tmp
+*.log
+
+# Local configuration (may contain WiFi passwords)
+configs/sys_config.json
